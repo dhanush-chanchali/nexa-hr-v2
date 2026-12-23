@@ -1,0 +1,36 @@
+{
+  "name": "nexa-hr",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "homepage": "https://dhanush-chanchali.github.io/Nexa-HR-/",
+  "scripts": {
+    "dev": "vite",
+    "server": "node --no-warnings server/index.js",
+    "start": "node --no-warnings server/index.js",
+    "build": "vite build",
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist",
+    "dev:full": "concurrently -k -n api,web -c yellow,cyan \"npm run server\" \"npm run dev\"",
+    "test": "node --no-warnings --test \"server/tests/*.test.js\"",
+    "migrate": "node --no-warnings server/db/cli.js"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "concurrently": "^10.1.0",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "lucide-react": "latest",
+    "puppeteer-core": "^25.12.0",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-router-dom": "latest",
+    "recharts": "latest",
+    "vite": "latest",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
+  }
+}

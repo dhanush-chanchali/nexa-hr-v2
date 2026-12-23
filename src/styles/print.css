@@ -1,0 +1,6 @@
+@media print {
+  :root, [data-theme="dark"] { --bg: #fff; --surface: #fff; --ink: #000; --text: #222; --muted: #555; --line: #ddd; --line-strong: #bbb; --brass-soft: #f6f1e6; color-scheme: light; }
+  .sidebar, .topbar, .page-head, .no-print, .toasts, .view-as, .skip { display: none !important; }
+  .app, .content { padding: 0 !important; max-width: none; } .card { box-shadow: none; } .slip-layout { display: block; } .slip { padding: 0; } .slip-cols { grid-template-columns: 1fr 1fr; }
+  * { print-color-adjust: exact; -webkit-print-color-adjust: exact; } @page { margin: 16mm; }
+}

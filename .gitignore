@@ -1,0 +1,13 @@
+node_modules
+dist
+.DS_Store
+*.log
+.env
+
+# Local data: never commit it
+server/data/
+server/uploads/
+server/backups/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
