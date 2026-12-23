@@ -22,6 +22,7 @@ import { router as platform } from "./modules/platform/routes.js";
 export function createApp() {
   const app = express();
   app.disable("x-powered-by");
+  if (config.isProduction) app.set("trust proxy", 1);
   app.use(requestId, securityHeaders);
   if (config.corsOrigins.length) app.use(cors({ origin: config.corsOrigins, credentials: true }));
   app.use("/api", rateLimit({ windowMs: 60000, max: 600 }), csrfGuard);
