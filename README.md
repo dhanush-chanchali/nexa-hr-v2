@@ -87,3 +87,8 @@ src/
 - **Holiday dates** that follow the moon, such as Eid, can shift. Check them each year.
 
 [PROGRESS.md](PROGRESS.md) lists what's built and what comes next.
+
+
+
+
+Deployed URL: https://nexa-hr-v2.onrender.com
